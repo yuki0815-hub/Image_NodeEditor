@@ -1,0 +1,49 @@
+# Ignore everything by default.
+*
+
+# Keep this ignore file itself.
+!.gitignore
+
+# Allow directories so Git can discover whitelisted files inside them.
+!*/
+
+# Markdown documentation.
+!*.md
+!**/*.md
+
+# C/C++ source and headers.
+!*.c
+!*.cc
+!*.cpp
+!*.cxx
+!*.h
+!*.hh
+!*.hpp
+!*.hxx
+!**/*.c
+!**/*.cc
+!**/*.cpp
+!**/*.cxx
+!**/*.h
+!**/*.hh
+!**/*.hpp
+!**/*.hxx
+
+# Qt / Visual Studio project files needed to build the code.
+!*.sln
+!*.vcxproj
+!*.vcxproj.filters
+!*.ui
+!*.qrc
+!**/*.sln
+!**/*.vcxproj
+!**/*.vcxproj.filters
+!**/*.ui
+!**/*.qrc
+
+# Keep generated and local tooling folders ignored.
+.vs/
+x64/
+**/x64/
+**/[Dd]ebug/
+**/[Rr]elease/
